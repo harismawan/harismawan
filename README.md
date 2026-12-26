@@ -4,8 +4,12 @@ Jakarta · DevOps Team Lead at [BNI](https://github.com/bni-api), on the wondr d
 
 ### Infrastructure and delivery
 
-- **[axle](https://github.com/harismawan/axle)** — a stateless API gateway driven by a single YAML file, hot-reloaded on SIGHUP. Streaming pass-through, BFF aggregation, and circuit breaking in Rust.
+- **[axle](https://github.com/harismawan/axle)** — one Rust binary for the edge: reverse proxy, API gateway, static/SPA server, and L4 TCP/UDP proxy. HTTP/1.1 through HTTP/3, driven by a single YAML file or running as a Kubernetes Ingress and Gateway API controller.
 - **[mock-json](https://github.com/harismawan/mock-json)** — a mock JSON API that hot-reloads from a ConfigMap. Same container locally, on OpenShift, or on plain Kubernetes.
+
+### Core banking
+
+- **[anvil](https://github.com/harismawan/anvil)** — a retail core banking engine in safe Rust. Strict double-entry ledger, no floating-point money, a tamper-evident write-ahead log, and atomic transfers across shards.
 
 ### Agents and AI tooling
 
